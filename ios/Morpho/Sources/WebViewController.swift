@@ -5,7 +5,7 @@ import WebKit
 /// le bundle). Si le build n'a pas été synchronisé, bascule sur
 /// l'application déployée en ligne.
 final class WebViewController: UIViewController, WKNavigationDelegate {
-    private static let remoteURL = URL(string: "https://mo-grid-837c953ac1fd.herokuapp.com")!
+    private static let remoteURL = URL(string: "https://mo-grid.onrender.com")!
 
     // #0f1117 — fond du thème sombre, évite un flash blanc au lancement.
     private static let background = UIColor(
